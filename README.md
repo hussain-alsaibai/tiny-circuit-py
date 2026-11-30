@@ -69,7 +69,8 @@ lets the downstream catch its breath, and probes for recovery automatically.
 ## Install
 
 ``bash
-pip install tiny-circuit-py
+# From GitHub (recommended -- not yet on PyPI)
+pip install https://github.com/hussain-alsaibai/tiny-circuit-py.git
 ``
 
 (No deps — pure Python 3.8+, standard library only.)
