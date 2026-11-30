@@ -70,7 +70,7 @@ lets the downstream catch its breath, and probes for recovery automatically.
 
 ``bash
 # From GitHub (recommended -- not yet on PyPI)
-pip install https://github.com/hussain-alsaibai/tiny-circuit-py.git
+pip install git+https://github.com/hussain-alsaibai/tiny-circuit-py.git
 ``
 
 (No deps — pure Python 3.8+, standard library only.)
